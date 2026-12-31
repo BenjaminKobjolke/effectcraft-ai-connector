@@ -107,6 +107,7 @@ Observed on 2026-12-26; check the installed version before relying on one.
 - **Expressions that fail** are kept and the text shows its plain value. `Project.save` looks for them in the first and the
   last frame only.
 - **At `time = duration` the picture is empty.** The last frame is at `Project.last_frame`.
+- **`trim` on several subpaths** trims all of them at once. Set `contents/trim/mode` to 1 to draw one after the other (2026-12-31).
 - **Subpaths that overlap** and turn in opposite directions make a hole; in PhotoCraft they are joined. `add_psd` turns them.
 - **A video leaves an empty `.effectcraft-cleanup-*` folder** beside it. `client.render` writes through a temporary folder.
 - **WebM alpha** is only seen by ffmpeg with `-c:v libvpx-vp9` before `-i`. Its colours are off by a few steps of 255.
